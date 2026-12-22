@@ -1,4 +1,4 @@
-<p align="center"> <picture> <source> <img width="100% src="AZ_B.svg"></picture></p>
+<p align="center"> <picture><img width="100% src="AZ_B.svg"></picture></p>
 
 # AMIR MAHDI ZANDIYEH
 
