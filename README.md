@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="Abolfazl Alizade | Web developer exploring automation and AI agents | Iran" src="profile/cards/header-light.svg"></picture></p>
+<p align="center"> <picture> <source> <img width="100% src="AZ_B.svg"></picture></p>
 
 # AMIR MAHDI ZANDIYEH
 
