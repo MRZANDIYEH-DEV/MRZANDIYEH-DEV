@@ -1,0 +1,316 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="370"
+     viewBox="0 0 1200 370">
+
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111111"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+
+    <linearGradient id="redLine">
+      <stop offset="0%" stop-color="#650817"/>
+      <stop offset="50%" stop-color="#D62839"/>
+      <stop offset="100%" stop-color="#650817"/>
+    </linearGradient>
+
+    <linearGradient id="gold">
+      <stop offset="0%" stop-color="#8D6A28"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8D6A28"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="bounds">
+      <rect width="1200" height="370" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bounds)">
+
+    <!-- Background -->
+    <rect width="1200" height="370" fill="url(#panel)"/>
+
+    <!-- MATRIX RAIN -->
+    <g font-family="monospace"
+       font-size="13"
+       font-weight="bold"
+       fill="#D62839">
+
+      <g transform="translate(35 0)" opacity=".22">
+        <text y="0">1<tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
+        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -370;0 370" dur="8s" repeatCount="indefinite"/>
+      </g>
+
+      <g transform="translate(115 0)" opacity=".16">
+        <text y="0">0<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
+        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -400;0 400" dur="11s" begin="-3s" repeatCount="indefinite"/>
+      </g>
+
+      <g transform="translate(205 0)" opacity=".19">
+        <text y="0">1<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
+        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -350;0 400" dur="9s" begin="-5s" repeatCount="indefinite"/>
+      </g>
+
+      <g transform="translate(315 0)" opacity=".12">
+        <text y="0">0<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
+        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -420;0 400" dur="12s" begin="-2s" repeatCount="indefinite"/>
+      </g>
+
+      <g transform="translate(440 0)" opacity=".18">
+        <text y="0">1<tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
+        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -380;0 400" dur="10s" begin="-6s" repeatCount="indefinite"/>
+      </g>
+
+      <g transform="translate(560 0)" opacity=".13">
+        <text y="0">0<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan></text>
+        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -400;0 400" dur="13s" begin="-4s" repeatCount="indefinite"/>
+      </g>
+
+      <g transform="translate(660 0)" opacity=".16">
+        <text y="0">1<tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
+        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -370;0 400" dur="9s" begin="-1s" repeatCount="indefinite"/>
+      </g>
+
+      <g transform="translate(770 0)" opacity=".2">
+        <text y="0">0<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan></text>
+        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -420;0 400" dur="11s" begin="-7s" repeatCount="indefinite"/>
+      </g>
+
+      <g transform="translate(900 0)" opacity=".14">
+        <text y="0">1<tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
+        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -390;0 400" dur="8s" begin="-4s" repeatCount="indefinite"/>
+      </g>
+
+      <g transform="translate(1010 0)" opacity=".19">
+        <text y="0">0<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan></text>
+        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -400;0 400" dur="12s" begin="-6s" repeatCount="indefinite"/>
+      </g>
+
+      <g transform="translate(1140 0)" opacity=".22">
+        <text y="0">1<tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
+        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -380;0 400" dur="10s" begin="-2s" repeatCount="indefinite"/>
+      </g>
+
+    </g>
+
+    <!-- Decorative Background -->
+    <circle cx="1090" cy="50" r="180"
+            fill="#D62839" opacity=".035"/>
+
+    <path d="M0 300 L350 0"
+          stroke="#D62839" opacity=".035"
+          stroke-width="1"/>
+
+    <!-- Border -->
+    <rect x="1" y="1" width="1198" height="368"
+          rx="15" fill="none"
+          stroke="#49101B" stroke-opacity=".8"/>
+
+    <!-- Header -->
+    <g transform="translate(48 38)">
+
+      <rect width="34" height="34" rx="8"
+            fill="#211014"
+            stroke="#76202D"/>
+
+      <path d="M17 9 V25 M9 17 H25"
+            stroke="#D62839"
+            stroke-width="1.5"
+            opacity=".9"/>
+
+      <text x="48" y="23"
+            font-family="Arial, sans-serif"
+            font-size="17"
+            font-weight="bold"
+            letter-spacing="2"
+            fill="#F2F2F2">
+        ABOUT ME
+      </text>
+
+      <text x="1100" y="21"
+            text-anchor="end"
+            font-family="monospace"
+            font-size="12"
+            letter-spacing="2"
+            fill="#D4AF37">
+        01 / PROFILE
+      </text>
+    </g>
+
+    <path d="M48 91 H1152"
+          stroke="#4A1820" stroke-width="1"/>
+
+    <!-- Left Content -->
+    <g font-family="Arial, sans-serif">
+
+      <text x="55" y="145"
+            font-size="32"
+            font-weight="bold"
+            fill="#F2F2F2">
+        Hello, I'm Amir.
+      </text>
+
+      <text x="55" y="177"
+            font-size="17"
+            font-weight="bold"
+            fill="#D62839">
+        Frontend Developer
+      </text>
+
+      <text x="55" y="218"
+            font-size="14"
+            fill="#B5B5B5">
+        I'm passionate about building modern, responsive,
+      </text>
+
+      <text x="55" y="242"
+            font-size="14"
+            fill="#B5B5B5">
+        and user-focused web experiences. I enjoy turning
+      </text>
+
+      <text x="55" y="266"
+            font-size="14"
+            fill="#B5B5B5">
+        creative ideas into clean interfaces and exploring
+      </text>
+
+      <text x="55" y="290"
+            font-size="14"
+            fill="#B5B5B5">
+        the intersection of design and development.
+      </text>
+
+      <text x="55" y="321"
+            font-size="12"
+            fill="#888888">
+        Always learning. Always building.
+      </text>
+
+    </g>
+
+    <!-- Vertical Separator -->
+    <path d="M635 112 V320"
+          stroke="#49202A" stroke-width="1"/>
+
+    <!-- Right Information Panel -->
+    <rect x="680" y="111" width="470" height="211"
+          rx="12" fill="#141414"
+          stroke="#292020"/>
+
+    <!-- Current Focus -->
+    <g font-family="Arial, sans-serif">
+
+      <text x="710" y="145"
+            font-size="11"
+            letter-spacing="2"
+            fill="#888888">
+        CURRENT FOCUS
+      </text>
+
+      <circle cx="1110" cy="140" r="5"
+              fill="#D62839" filter="url(#glow)">
+        <animate attributeName="opacity"
+                 values="1;.3;1"
+                 dur="2s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <text x="710" y="174"
+            font-size="19"
+            font-weight="bold"
+            fill="#F2F2F2">
+        Frontend Development
+      </text>
+
+      <text x="710" y="195"
+            font-size="11"
+            letter-spacing="1"
+            fill="#D62839">
+        IN PROGRESS
+      </text>
+
+      <path d="M710 212 H1120"
+            stroke="#393030"/>
+
+      <!-- Technologies -->
+      <text x="710" y="239"
+            font-size="11"
+            letter-spacing="2"
+            fill="#888888">
+        CORE TECHNOLOGIES
+      </text>
+
+      <text x="710" y="264"
+            font-size="14"
+            fill="#E5E5E5">
+        HTML  /  CSS  /  JavaScript
+      </text>
+
+      <text x="710" y="284"
+            font-size="14"
+            fill="#E5E5E5">
+        Bootstrap
+      </text>
+
+      <path d="M710 299 H1120"
+            stroke="#393030"/>
+
+      <!-- Next Chapter -->
+      <text x="710" y="317"
+            font-size="10"
+            letter-spacing="1.5"
+            fill="#888888">
+        NEXT CHAPTER:
+      </text>
+
+      <text x="835" y="317"
+            font-size="12"
+            font-weight="bold"
+            fill="#D4AF37">
+        BACKEND DEVELOPMENT
+      </text>
+
+    </g>
+
+    <!-- Footer -->
+    <path d="M48 340 H1152"
+          stroke="#4A1820"/>
+
+    <text x="55" y="357"
+          font-family="monospace"
+          font-size="10"
+          letter-spacing="1.5"
+          fill="#777777">
+      DESIGN MINDS. BUILD EXPERIENCES.
+    </text>
+
+    <text x="1145" y="357"
+          text-anchor="end"
+          font-family="monospace"
+          font-size="10"
+          fill="#D4AF37">
+      AZ © 2026
+    </text>
+
+    <!-- Animated Accent -->
+    <rect x="48" y="90" width="80" height="1.5"
+          fill="url(#redLine)">
+      <animate attributeName="width"
+               values="80;180;80"
+               dur="4s"
+               repeatCount="indefinite"/>
+    </rect>
+
+  </g>
+</svg>
