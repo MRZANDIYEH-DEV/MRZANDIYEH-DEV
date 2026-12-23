@@ -1,4 +1,5 @@
-<p align="center"> <picture><img width="100% src="AZ_B.svg"></picture></p>
+
+<p align="center"> <img src="./assets/matrix-hero.svg" width="100%" alt="Amir Mahdi Zandiyeh - Web Developer"/> </p>
 
 # AMIR MAHDI ZANDIYEH
 
