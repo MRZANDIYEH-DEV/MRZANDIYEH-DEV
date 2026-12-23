@@ -2,7 +2,15 @@
 <p align="center"> <img src="./assets/matrix-hero.svg" width="100%" alt="Amir Mahdi Zandiyeh - Web Developer"/> </p>
 
 
-<p align="center"> <img src="./assets/AZ-ABOUTME" width="100%" alt="About Amir Mahdi Zandiyeh"/> </p>
+
+<p align="center">
+  <img
+    src="./assets/about-me.svg"
+    width="100%"
+    alt="About Amir Mahdi Zandiyeh"
+  />
+</p>
+
 
 # AMIR MAHDI ZANDIYEH
 
