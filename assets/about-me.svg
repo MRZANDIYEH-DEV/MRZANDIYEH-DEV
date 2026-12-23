@@ -287,22 +287,6 @@
     <path d="M48 340 H1152"
           stroke="#4A1820"/>
 
-    <text x="55" y="357"
-          font-family="monospace"
-          font-size="10"
-          letter-spacing="1.5"
-          fill="#777777">
-      DESIGN MINDS. BUILD EXPERIENCES.
-    </text>
-
-    <text x="1145" y="357"
-          text-anchor="end"
-          font-family="monospace"
-          font-size="10"
-          fill="#D4AF37">
-      AZ © 2026
-    </text>
-
     <!-- Animated Accent -->
     <rect x="48" y="90" width="80" height="1.5"
           fill="url(#redLine)">
