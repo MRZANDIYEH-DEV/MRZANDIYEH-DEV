@@ -7,8 +7,8 @@
   <defs>
     <!-- Background -->
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#050505"/>
-      <stop offset="100%" stop-color="#100608"/>
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#000000"/>
     </linearGradient>
 
     <!-- Blood Red -->
@@ -53,13 +53,6 @@
 
     <!-- Main Background -->
     <rect width="1200" height="430" fill="url(#bg)"/>
-
-    <!-- Atmospheric Glow -->
-    <ellipse cx="600" cy="210"
-             rx="480" ry="210"
-             fill="#9B1028"
-             opacity=".10"
-             filter="url(#softGlow)"/>
 
     <!-- MATRIX RAIN -->
     <g font-family="monospace"
@@ -206,24 +199,14 @@
 
     <!-- Dark central readability layer -->
     <rect x="0" y="0" width="1200" height="430"
-          fill="#050505" opacity=".58"/>
-
-    <ellipse cx="600" cy="215" rx="440" ry="190"
-             fill="#080808" opacity=".48"/>
-
-    <!-- Subtle frame -->
-    <rect x="1" y="1" width="1198" height="428"
-          rx="15" fill="none"
-          stroke="#641020" stroke-opacity=".65"/>
-
-   
-
+          fill="#050505" opacity=".2"/>
+       
     <!-- Main content -->
     <g text-anchor="middle">
 
       <text x="600" y="193"
             font-family="Arial, sans-serif"
-            font-size="53"
+            font-size="65"
             font-weight="bold"
             letter-spacing=".5"
             fill="url(#title)">
