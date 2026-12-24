@@ -1,63 +1,53 @@
-        messages = "; ".join(
-            item.get("message", "Unknown GraphQL error")
-            for item in payload["errors"]
-        )
-        raise RuntimeError(f"GitHub GraphQL error: {messages}")
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError, URLError
+import json
+import os
+import re
+import sys
 
-    user = payload.get("data", {}).get("user")
-    if user is None:
-        raise RuntimeError(
-            f"GitHub user '{USERNAME}' was not found or is not accessible."
-        )
-    return user
+USERNAME = os.environ.get("GITHUB_USERNAME", "MRZANDIYEH-DEV")
+TOKEN = os.environ.get("PROFILE_STATS_TOKEN") or os.environ.get("GITHUB_TOKEN")
+OUTPUT = Path("assets/github-stats.svg")
 
-
-def fetch_stats():
-    now = datetime.now(timezone.utc)
-    year_start = datetime(now.year, 1, 1, tzinfo=timezone.utc)
-
-    after = None
-    repo_count = 0
-    total_stars = 0
-    followers = None
-    contributions = None
-
-    while True:
-        user = graphql({
-            "login": USERNAME,
-            "from": year_start.isoformat(),
-            "to": now.isoformat(),
-            "after": after,
-        })
-
-        followers = user["followers"]["totalCount"]
-        contributions = user["contributionsCollection"][
-            "contributionCalendar"
-        ]["totalContributions"]
-
-        repositories = user["repositories"]
-        repo_count = repositories["totalCount"]
-        total_stars += sum(
-            repository["stargazerCount"]
-            for repository in repositories["nodes"]
-        )
-
-        page_info = repositories["pageInfo"]
-        if not page_info["hasNextPage"]:
-            break
-
-        after = page_info["endCursor"]
-        if not after:
-            raise RuntimeError("GitHub returned hasNextPage without an endCursor.")
-
-    return {
-        "repositories": repo_count,
-        "stars": total_stars,
-        "followers": followers,
-        "contributions": contributions,
-        "updated": now.strftime("%Y-%m-%d %H:%M UTC"),
+QUERY = """
+query($login: String!, $from: DateTime!, $to: DateTime!, $after: String) {
+  user(login: $login) {
+    followers { totalCount }
+    contributionsCollection(from: $from, to: $to) {
+      contributionCalendar { totalContributions }
     }
+    repositories(
+      first: 100,
+      after: $after,
+      ownerAffiliations: OWNER,
+      privacy: PUBLIC,
+      isFork: false
+    ) {
+      totalCount
+      nodes { stargazerCount }
+      pageInfo { hasNextPage endCursor }
+    }
+  }
+}
+"""
 
 
-def update_svg(stats):
-    if not OUTPUT.is_file():
+def graphql(variables):
+    if not TOKEN:
+        raise RuntimeError(
+            "No API token found. Set PROFILE_STATS_TOKEN or use GITHUB_TOKEN."
+        )
+
+    body = json.dumps({"query": QUERY, "variables": variables}).encode("utf-8")
+    request = Request(
+        "https://api.github.com/graphql",
+        data=body,
+        method="POST",
+        headers={
+            "Authorization": f"Bearer {TOKEN}",
+            "Content-Type": "application/json",
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "MRZANDIYEH-DEV-profile-stats",
+        },
