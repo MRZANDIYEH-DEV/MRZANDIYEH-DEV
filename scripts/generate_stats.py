@@ -40,6 +40,7 @@ def graphql(query, variables):
 def fetch_stats():
     now = datetime.now(timezone.utc)
     year_start = datetime(now.year, 1, 1, tzinfo=timezone.utc)
+    
     query = '''
     query($login: String!, $from: DateTime!, $to: DateTime!, $after: String) {
       user(login: $login) {
@@ -51,3 +52,7 @@ def fetch_stats():
           totalCount
           nodes { stargazerCount }
           pageInfo { hasNextPage endCursor }
+        }
+      }
+    }
+    '''
