@@ -5,17 +5,20 @@
      viewBox="0 0 1200 370">
 
   <defs>
-    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#111111"/>
-      <stop offset="100%" stop-color="#080808"/>
+
+        <!-- Background -->
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#000000"/>
     </linearGradient>
 
-    <linearGradient id="redLine">
-      <stop offset="0%" stop-color="#650817"/>
-      <stop offset="50%" stop-color="#D62839"/>
-      <stop offset="100%" stop-color="#650817"/>
+       <!-- Blood Red -->
+    <linearGradient id="rain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF6675" stop-opacity=".9"/>
+      <stop offset="35%" stop-color="#C41230" stop-opacity=".7"/>
+      <stop offset="100%" stop-color="#650817" stop-opacity=".05"/>
     </linearGradient>
-
+       
     <linearGradient id="gold">
       <stop offset="0%" stop-color="#8D6A28"/>
       <stop offset="50%" stop-color="#D4AF37"/>
@@ -42,64 +45,145 @@
 
     <!-- MATRIX RAIN -->
     <g font-family="monospace"
-       font-size="13"
+       font-size="15"
        font-weight="bold"
-       fill="#D62839">
+       fill="url(#rain)">
 
-      <g transform="translate(35 0)" opacity=".22">
-        <text y="0">1<tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
-        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -370;0 370" dur="8s" repeatCount="indefinite"/>
-      </g>
+         <!-- Column 01 -->
+      <text x="12" y="-180">1<tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan>
+        <animate attributeName="y" from="-180" to="510" dur="8s" repeatCount="indefinite"/>
+      </text>
 
-      <g transform="translate(115 0)" opacity=".16">
-        <text y="0">0<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
-        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -400;0 400" dur="11s" begin="-3s" repeatCount="indefinite"/>
-      </g>
+      <!-- Column 02 -->
+      <text x="55" y="-300">0<tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan>
+        <animate attributeName="y" from="-300" to="500" dur="11s" repeatCount="indefinite"/>
+      </text>
 
-      <g transform="translate(205 0)" opacity=".19">
-        <text y="0">1<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
-        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -350;0 400" dur="9s" begin="-5s" repeatCount="indefinite"/>
-      </g>
+      <!-- Column 03 -->
+      <text x="100" y="-100">1<tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">1</tspan>
+        <animate attributeName="y" from="-100" to="500" dur="9s" repeatCount="indefinite"/>
+      </text>
 
-      <g transform="translate(315 0)" opacity=".12">
-        <text y="0">0<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
-        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -420;0 400" dur="12s" begin="-2s" repeatCount="indefinite"/>
-      </g>
+      <!-- Column 04 -->
+      <text x="145" y="-250">0<tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan>
+        <animate attributeName="y" from="-250" to="520" dur="12s" repeatCount="indefinite"/>
+      </text>
 
-      <g transform="translate(440 0)" opacity=".18">
-        <text y="0">1<tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
-        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -380;0 400" dur="10s" begin="-6s" repeatCount="indefinite"/>
-      </g>
+      <!-- Column 05 -->
+      <text x="190" y="-350">1<tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">0</tspan>
+        <animate attributeName="y" from="-350" to="500" dur="10s" repeatCount="indefinite"/>
+      </text>
 
-      <g transform="translate(560 0)" opacity=".13">
-        <text y="0">0<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan></text>
-        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -400;0 400" dur="13s" begin="-4s" repeatCount="indefinite"/>
-      </g>
+      <!-- Column 06 -->
+      <text x="235" y="-150">0<tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan>
+        <animate attributeName="y" from="-150" to="500" dur="7s" repeatCount="indefinite"/>
+      </text>
 
-      <g transform="translate(660 0)" opacity=".16">
-        <text y="0">1<tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
-        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -370;0 400" dur="9s" begin="-1s" repeatCount="indefinite"/>
-      </g>
+      <!-- Column 07 -->
+      <text x="280" y="-400">1<tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">0</tspan>
+        <animate attributeName="y" from="-400" to="500" dur="13s" repeatCount="indefinite"/>
+      </text>
 
-      <g transform="translate(770 0)" opacity=".2">
-        <text y="0">0<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan></text>
-        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -420;0 400" dur="11s" begin="-7s" repeatCount="indefinite"/>
-      </g>
+      <!-- Column 08 -->
+      <text x="325" y="-200">0<tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan>
+        <animate attributeName="y" from="-200" to="500" dur="9s" repeatCount="indefinite"/>
+      </text>
 
-      <g transform="translate(900 0)" opacity=".14">
-        <text y="0">1<tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
-        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -390;0 400" dur="8s" begin="-4s" repeatCount="indefinite"/>
-      </g>
+      <!-- Column 09 -->
+      <text x="370" y="-320">1<tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">0</tspan>
+        <animate attributeName="y" from="-320" to="500" dur="11s" repeatCount="indefinite"/>
+      </text>
 
-      <g transform="translate(1010 0)" opacity=".19">
-        <text y="0">0<tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan></text>
-        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -400;0 400" dur="12s" begin="-6s" repeatCount="indefinite"/>
-      </g>
+      <!-- Column 10 -->
+      <text x="415" y="-100">0<tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan>
+        <animate attributeName="y" from="-100" to="500" dur="8s" repeatCount="indefinite"/>
+      </text>
 
-      <g transform="translate(1140 0)" opacity=".22">
-        <text y="0">1<tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan></text>
-        <animateTransform attributeName="transform" additive="sum" type="translate" values="0 -380;0 400" dur="10s" begin="-2s" repeatCount="indefinite"/>
-      </g>
+      <!-- Column 11 -->
+      <text x="460" y="-270">1<tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">1</tspan>
+        <animate attributeName="y" from="-270" to="500" dur="12s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 12 -->
+      <text x="505" y="-380">0<tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan>
+        <animate attributeName="y" from="-380" to="500" dur="10s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 13 -->
+      <text x="550" y="-160">1<tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan>
+        <animate attributeName="y" from="-160" to="500" dur="7s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 14 -->
+      <text x="595" y="-300">0<tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan>
+        <animate attributeName="y" from="-300" to="500" dur="13s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 15 -->
+      <text x="640" y="-120">1<tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">0</tspan>
+        <animate attributeName="y" from="-120" to="500" dur="9s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 16 -->
+      <text x="685" y="-350">0<tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan>
+        <animate attributeName="y" from="-350" to="500" dur="11s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 17 -->
+      <text x="730" y="-220">1<tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan>
+        <animate attributeName="y" from="-220" to="500" dur="8s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 18 -->
+      <text x="775" y="-400">0<tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan>
+        <animate attributeName="y" from="-400" to="500" dur="12s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 19 -->
+      <text x="820" y="-140">1<tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">1</tspan>
+        <animate attributeName="y" from="-140" to="500" dur="10s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 20 -->
+      <text x="865" y="-300">0<tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan>
+        <animate attributeName="y" from="-300" to="500" dur="9s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 21 -->
+      <text x="910" y="-180">1<tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan>
+        <animate attributeName="y" from="-180" to="500" dur="7s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 22 -->
+      <text x="955" y="-380">0<tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan>
+        <animate attributeName="y" from="-380" to="500" dur="13s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 23 -->
+      <text x="1000" y="-120">1<tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan>
+        <animate attributeName="y" from="-120" to="500" dur="10s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 24 -->
+      <text x="1045" y="-280">0<tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan>
+        <animate attributeName="y" from="-280" to="500" dur="8s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 25 -->
+      <text x="1090" y="-400">1<tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan>
+        <animate attributeName="y" from="-400" to="500" dur="11s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 26 -->
+      <text x="1135" y="-160">0<tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan>
+        <animate attributeName="y" from="-160" to="500" dur="9s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Column 27 -->
+      <text x="1180" y="-320">1<tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan>
+        <animate attributeName="y" from="-320" to="500" dur="12s" repeatCount="indefinite"/>
+      </text>
+
 
     </g>
 
@@ -137,14 +221,6 @@
         ABOUT ME
       </text>
 
-      <text x="1100" y="21"
-            text-anchor="end"
-            font-family="monospace"
-            font-size="12"
-            letter-spacing="2"
-            fill="#D4AF37">
-        01 / PROFILE
-      </text>
     </g>
 
     <path d="M48 91 H1152"
@@ -233,52 +309,47 @@
         Frontend Development
       </text>
 
-      <text x="710" y="195"
-            font-size="11"
+      <text x="923" y="174"
+            font-size="12"
             letter-spacing="1"
             fill="#D62839">
-        IN PROGRESS
+        (IN PROGRESS)
       </text>
 
-      <path d="M710 212 H1120"
-            stroke="#393030"/>
-
-      <!-- Technologies -->
-      <text x="710" y="239"
-            font-size="11"
-            letter-spacing="2"
-            fill="#888888">
-        CORE TECHNOLOGIES
-      </text>
-
-      <text x="710" y="264"
-            font-size="14"
-            fill="#E5E5E5">
-        HTML  /  CSS  /  JavaScript
-      </text>
-
-      <text x="710" y="284"
-            font-size="14"
-            fill="#E5E5E5">
-        Bootstrap
-      </text>
-
-      <path d="M710 299 H1120"
-            stroke="#393030"/>
-
-      <!-- Next Chapter -->
-      <text x="710" y="317"
+          <text x="710" y="194"
             font-size="10"
-            letter-spacing="1.5"
-            fill="#888888">
-        NEXT CHAPTER:
+            fill="#E5E5E5">
+        HTML  /  CSS  /  JAVASCRIPT / BOOTSTRAP / 
       </text>
 
-      <text x="835" y="317"
-            font-size="12"
+         <text x="710" y="214"
+            font-size="10"
+            fill="#E5E5E5">
+        WORDPRESS / ELEMENTOR
+      </text>
+
+
+      <path d="M710 226 H1120"
+            stroke="#393030"/>
+
+       <text x="710" y="254"
+            font-size="19"
             font-weight="bold"
-            fill="#D4AF37">
+            fill="#F2F2F2">
         BACKEND DEVELOPMENT
+      </text>
+
+      <text x="958" y="254"
+            font-size="12"
+            letter-spacing="1"
+            fill="#D62839">
+        (SOON)
+      </text>
+
+          <text x="710" y="274"
+            font-size="10"
+            fill="#E5E5E5">
+        MYSQL  /  PHP  /  SERVER / DATABASE / FRAMEWORKS
       </text>
 
     </g>
