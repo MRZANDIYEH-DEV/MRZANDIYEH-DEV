@@ -12,11 +12,12 @@
       <stop offset="100%" stop-color="#000000"/>
     </linearGradient>
 
-       <!-- Blood Red -->
+    <!-- Blood Red -->
     <linearGradient id="rain" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FF6675" stop-opacity=".9"/>
-      <stop offset="35%" stop-color="#C41230" stop-opacity=".7"/>
-      <stop offset="100%" stop-color="#650817" stop-opacity=".05"/>
+      <stop offset="0%" stop-color="#ff0303" stop-opacity=".05"/>
+      <stop offset="35%" stop-color="#ff0303" stop-opacity=".3"/>
+      <stop offset="75%" stop-color="#ff0303" stop-opacity=".7"/>
+      <stop offset="100%" stop-color="#ff0303" stop-opacity="10"/>
     </linearGradient>
        
     <linearGradient id="gold">
