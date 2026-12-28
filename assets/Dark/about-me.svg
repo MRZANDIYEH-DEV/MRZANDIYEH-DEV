@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+
+  <defs><clipPath id="panel-clip"><rect x="1.0" y="1.0" width="1198.0" height="338.0" rx="26" /></clipPath></defs><g clip-path="url(#panel-clip)"><defs>
+
+        
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+
+    
+    <linearGradient id="rain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff0303" stop-opacity=".04" />
+      <stop offset="35%" stop-color="#ff0303" stop-opacity=".2" />
+      <stop offset="75%" stop-color="#ff0303" stop-opacity=".45" />
+      <stop offset="100%" stop-color="#ff0303" stop-opacity=".8" />
+    </linearGradient>
+       
+    <linearGradient id="gold">
+      <stop offset="0%" stop-color="#8D6A28" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#8D6A28" />
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="bounds">
+      <rect width="1200" height="340" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bounds)">
+
+    
+    <rect width="1200" height="340" fill="url(#panel)" />
+
+    
+    <g font-family="monospace" font-size="15" font-weight="bold" fill="url(#rain)">
+      <text x="12" y="-180">1<tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan><animate attributeName="y" from="-180" to="510" dur="8s" repeatCount="indefinite" /></text>
+      <text x="55" y="-300">0<tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan><tspan x="55" dy="20">0</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan><tspan x="55" dy="20">1</tspan><animate attributeName="y" from="-300" to="500" dur="11s" repeatCount="indefinite" /></text>
+      <text x="100" y="-100">1<tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">1</tspan><animate attributeName="y" from="-100" to="500" dur="9s" repeatCount="indefinite" /></text>
+      <text x="145" y="-250">0<tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan><tspan x="145" dy="20">0</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan><animate attributeName="y" from="-250" to="520" dur="12s" repeatCount="indefinite" /></text>
+      <text x="190" y="-350">1<tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">1</tspan><animate attributeName="y" from="-350" to="500" dur="10s" repeatCount="indefinite" /></text>
+      <text x="235" y="-150">0<tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan><tspan x="235" dy="20">0</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan><tspan x="235" dy="20">1</tspan><animate attributeName="y" from="-150" to="500" dur="7s" repeatCount="indefinite" /></text>
+      <text x="280" y="-400">1<tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">1</tspan><animate attributeName="y" from="-400" to="500" dur="13s" repeatCount="indefinite" /></text>
+      <text x="325" y="-200">0<tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan><tspan x="325" dy="20">0</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan><animate attributeName="y" from="-200" to="500" dur="9s" repeatCount="indefinite" /></text>
+      <text x="370" y="-320">1<tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">0</tspan><animate attributeName="y" from="-320" to="500" dur="11s" repeatCount="indefinite" /></text>
+      <text x="415" y="-100">0<tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan><tspan x="415" dy="20">0</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan><tspan x="415" dy="20">1</tspan><animate attributeName="y" from="-100" to="500" dur="8s" repeatCount="indefinite" /></text>
+      <text x="460" y="-270">1<tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">0</tspan><animate attributeName="y" from="-270" to="500" dur="12s" repeatCount="indefinite" /></text>
+      <text x="505" y="-380">0<tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan><tspan x="505" dy="20">0</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan><tspan x="505" dy="20">1</tspan><animate attributeName="y" from="-380" to="500" dur="10s" repeatCount="indefinite" /></text>
+      <text x="550" y="-160">1<tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">0</tspan><animate attributeName="y" from="-160" to="500" dur="7s" repeatCount="indefinite" /></text>
+      <text x="595" y="-300">0<tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan><animate attributeName="y" from="-300" to="500" dur="13s" repeatCount="indefinite" /></text>
+      <text x="640" y="-120">1<tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">1</tspan><animate attributeName="y" from="-120" to="500" dur="9s" repeatCount="indefinite" /></text>
+      <text x="685" y="-350">0<tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan><tspan x="685" dy="20">0</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan><tspan x="685" dy="20">1</tspan><animate attributeName="y" from="-350" to="500" dur="11s" repeatCount="indefinite" /></text>
+      <text x="730" y="-220">1<tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan><tspan x="730" dy="20">1</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan><tspan x="730" dy="20">0</tspan><animate attributeName="y" from="-220" to="500" dur="8s" repeatCount="indefinite" /></text>
+      <text x="775" y="-400">0<tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan><tspan x="775" dy="20">0</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan><animate attributeName="y" from="-400" to="500" dur="12s" repeatCount="indefinite" /></text>
+      <text x="820" y="-140">1<tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">0</tspan><animate attributeName="y" from="-140" to="500" dur="10s" repeatCount="indefinite" /></text>
+      <text x="865" y="-300">0<tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan><tspan x="865" dy="20">0</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan><tspan x="865" dy="20">1</tspan><animate attributeName="y" from="-300" to="500" dur="9s" repeatCount="indefinite" /></text>
+      <text x="910" y="-180">1<tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan><animate attributeName="y" from="-180" to="500" dur="7s" repeatCount="indefinite" /></text>
+      <text x="955" y="-380">0<tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan><tspan x="955" dy="20">0</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan><tspan x="955" dy="20">1</tspan><animate attributeName="y" from="-380" to="500" dur="13s" repeatCount="indefinite" /></text>
+      <text x="1000" y="-120">1<tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan><tspan x="1000" dy="20">1</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan><tspan x="1000" dy="20">0</tspan><animate attributeName="y" from="-120" to="500" dur="10s" repeatCount="indefinite" /></text>
+      <text x="1045" y="-280">0<tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan><tspan x="1045" dy="20">0</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan><animate attributeName="y" from="-280" to="500" dur="8s" repeatCount="indefinite" /></text>
+      <text x="1090" y="-400">1<tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">1</tspan><animate attributeName="y" from="-400" to="500" dur="11s" repeatCount="indefinite" /></text>
+      <text x="1135" y="-160">0<tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan><tspan x="1135" dy="20">0</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan><tspan x="1135" dy="20">1</tspan><animate attributeName="y" from="-160" to="500" dur="9s" repeatCount="indefinite" /></text>
+      <text x="1180" y="-320">1<tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan><animate attributeName="y" from="-320" to="500" dur="12s" repeatCount="indefinite" /></text>
+    </g>
+
+    
+    <circle cx="1090" cy="50" r="180" fill="#D62839" opacity=".035" />
+
+    <path d="M0 300 L350 0" stroke="#D62839" opacity=".035" stroke-width="1" />
+
+    
+    
+
+    
+    <g transform="translate(48 26)">
+
+      <rect width="34" height="34" rx="8" fill="#211014" stroke="#76202D" />
+
+      <path d="M17 9 V25 M9 17 H25" stroke="#D62839" stroke-width="1.5" opacity=".9" />
+
+      <text x="48" y="23" font-family="Arial, sans-serif" font-size="17" font-weight="bold" letter-spacing="2" fill="#F2F2F2">
+        ABOUT ME
+      </text>
+
+    </g>
+
+    <path d="M48 76 H1152" stroke="#4A1820" stroke-width="1" />
+
+    
+    <g font-family="Arial, sans-serif">
+
+      <text x="48" y="130" font-size="36" font-weight="bold" fill="#F2F2F2">
+        Hello, I'm Amir.
+      </text>
+
+      <text x="48" y="160" font-size="18" font-weight="bold" fill="#D62839">
+        Frontend Developer
+      </text>
+
+      <text x="48" y="196" font-size="16" fill="#B5B5B5">
+        I'm passionate about building modern, responsive,
+      </text>
+
+      <text x="48" y="222" font-size="16" fill="#B5B5B5">
+        and user-focused web experiences. I enjoy turning
+      </text>
+
+      <text x="48" y="248" font-size="16" fill="#B5B5B5">
+        creative ideas into clean interfaces and exploring
+      </text>
+
+      <text x="48" y="274" font-size="16" fill="#B5B5B5">
+        the intersection of design and development.
+      </text>
+
+      <text x="48" y="302" font-size="13" fill="#888888">
+        Always learning. Always building.
+      </text>
+
+    </g>
+
+    
+    <path d="M620 94 V296" stroke="#49202A" stroke-width="1" />
+
+    
+    <rect x="660" y="94" width="492" height="202" rx="12" fill="#141414" stroke="#292020" />
+
+    
+    <g font-family="Arial, sans-serif">
+
+      <text x="692" y="122" font-size="12" letter-spacing="2" fill="#888888">
+        CURRENT FOCUS
+      </text>
+
+      <circle cx="1118" cy="117" r="5" fill="#D62839" filter="url(#glow)">
+        <animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite" />
+      </circle>
+
+      
+      <rect x="692" y="134" width="3" height="18" rx="1.5" fill="#D62839" />
+      <text x="706" y="149" font-size="19" font-weight="bold" fill="#F2F2F2">
+        Frontend Development
+      </text>
+      <rect x="1004" y="131" width="118" height="20" rx="10" fill="#2a0d12" stroke="#76202D" />
+      <text x="1063" y="145" font-size="10" letter-spacing="1" fill="#ff4d5e" text-anchor="middle">IN PROGRESS</text>
+
+      <rect x="706" y="160" width="56" height="22" rx="11" fill="#1d1d1d" stroke="#3a2a2e" />
+      <text x="734" y="175" font-size="11" letter-spacing=".5" fill="#E5E5E5" text-anchor="middle">HTML</text>
+      <rect x="770" y="160" width="49" height="22" rx="11" fill="#1d1d1d" stroke="#3a2a2e" />
+      <text x="794" y="175" font-size="11" letter-spacing=".5" fill="#E5E5E5" text-anchor="middle">CSS</text>
+      <rect x="827" y="160" width="92" height="22" rx="11" fill="#1d1d1d" stroke="#3a2a2e" />
+      <text x="873" y="175" font-size="11" letter-spacing=".5" fill="#E5E5E5" text-anchor="middle">JAVASCRIPT</text>
+      <rect x="706" y="188" width="94" height="22" rx="11" fill="#1d1d1d" stroke="#3a2a2e" />
+      <text x="753" y="203" font-size="11" letter-spacing=".5" fill="#E5E5E5" text-anchor="middle">BOOTSTRAP</text>
+      <rect x="808" y="188" width="98" height="22" rx="11" fill="#1d1d1d" stroke="#3a2a2e" />
+      <text x="857" y="203" font-size="11" letter-spacing=".5" fill="#E5E5E5" text-anchor="middle">WORDPRESS</text>
+      <rect x="914" y="188" width="94" height="22" rx="11" fill="#1d1d1d" stroke="#3a2a2e" />
+      <text x="961" y="203" font-size="11" letter-spacing=".5" fill="#E5E5E5" text-anchor="middle">ELEMENTOR</text>
+
+      <path d="M692 222 H1122" stroke="#393030" />
+
+      
+      <rect x="692" y="232" width="3" height="18" rx="1.5" fill="#D4AF37" />
+      <text x="706" y="247" font-size="19" font-weight="bold" fill="#F2F2F2">
+        BACKEND DEVELOPMENT
+      </text>
+      <rect x="1060" y="229" width="62" height="20" rx="10" fill="#241d0d" stroke="#8D6A28" />
+      <text x="1091" y="243" font-size="10" letter-spacing="1" fill="#D4AF37" text-anchor="middle">SOON</text>
+
+      <rect x="706" y="258" width="65" height="22" rx="11" fill="#1d1d1d" stroke="#3a2a2e" />
+      <text x="738" y="273" font-size="11" letter-spacing=".5" fill="#E5E5E5" text-anchor="middle">MYSQL</text>
+      <rect x="779" y="258" width="49" height="22" rx="11" fill="#1d1d1d" stroke="#3a2a2e" />
+      <text x="803" y="273" font-size="11" letter-spacing=".5" fill="#E5E5E5" text-anchor="middle">PHP</text>
+      <rect x="836" y="258" width="71" height="22" rx="11" fill="#1d1d1d" stroke="#3a2a2e" />
+      <text x="871" y="273" font-size="11" letter-spacing=".5" fill="#E5E5E5" text-anchor="middle">SERVER</text>
+      <rect x="915" y="258" width="83" height="22" rx="11" fill="#1d1d1d" stroke="#3a2a2e" />
+      <text x="956" y="273" font-size="11" letter-spacing=".5" fill="#E5E5E5" text-anchor="middle">DATABASE</text>
+      <rect x="1006" y="258" width="106" height="22" rx="11" fill="#1d1d1d" stroke="#3a2a2e" />
+      <text x="1059" y="273" font-size="11" letter-spacing=".5" fill="#E5E5E5" text-anchor="middle">FRAMEWORKS</text>
+
+    </g>
+
+    
+    
+
+    
+    <rect x="48" y="75" width="80" height="1.5" fill="url(#redLine)">
+      <animate attributeName="width" values="80;180;80" dur="4s" repeatCount="indefinite" />
+    </rect>
+
+  </g>
+</g><rect x="1.0" y="1.0" width="1198.0" height="338.0" rx="26" fill="none" stroke="#ff0303" stroke-opacity=".6" stroke-width="2" /></svg>
