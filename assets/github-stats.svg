@@ -13,10 +13,10 @@
 </defs>
 <rect width="1200" height="1000" fill="#000000"/>
 <defs><clipPath id="stats-clip"><rect x="0" y="0" width="1200" height="250"/></clipPath><linearGradient id="stats-rain" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ff0303" stop-opacity=".05"/>
-      <stop offset="35%" stop-color="#ff0303" stop-opacity=".3"/>
-      <stop offset="75%" stop-color="#ff0303" stop-opacity=".7"/>
-      <stop offset="100%" stop-color="#ff0303" stop-opacity="10"/>
+      <stop offset="0%" stop-color="#ff0303" stop-opacity=".04"/>
+      <stop offset="35%" stop-color="#ff0303" stop-opacity=".2"/>
+      <stop offset="75%" stop-color="#ff0303" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#ff0303" stop-opacity=".8"/>
     </linearGradient></defs>
 <g clip-path="url(#stats-clip)"><rect x="0" y="0" width="1200" height="250" fill="url(#background)"/>
 <g transform="translate(0 0)"><g font-family="monospace"
@@ -161,12 +161,12 @@
 
     </g></g></g>
 <text x="60" y="36" fill="#ff0303" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">01  /  GITHUB STATISTICS</text>
-<path d="M60 50 H1140" stroke="url(#red-accent)" stroke-width="1"/>
+
 <defs><clipPath id="activity-clip"><rect x="0" y="250" width="1200" height="190"/></clipPath><linearGradient id="activity-rain" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ff0303" stop-opacity=".05"/>
-      <stop offset="35%" stop-color="#ff0303" stop-opacity=".3"/>
-      <stop offset="75%" stop-color="#ff0303" stop-opacity=".7"/>
-      <stop offset="100%" stop-color="#ff0303" stop-opacity="10"/>
+      <stop offset="0%" stop-color="#ff0303" stop-opacity=".04"/>
+      <stop offset="35%" stop-color="#ff0303" stop-opacity=".2"/>
+      <stop offset="75%" stop-color="#ff0303" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#ff0303" stop-opacity=".8"/>
     </linearGradient></defs>
 <g clip-path="url(#activity-clip)"><rect x="0" y="250" width="1200" height="190" fill="url(#background)"/>
 <g transform="translate(0 250)"><g font-family="monospace"
@@ -310,14 +310,14 @@
       </text>
 
     </g></g></g>
-<path d="M36 250 H1164" stroke="#ff0303" stroke-opacity=".35"/>
+
 <text x="60" y="286" fill="#ff0303" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">02  /  CONTRIBUTION ACTIVITY</text>
-<path d="M60 300 H1140" stroke="url(#red-accent)" stroke-width="1"/>
+
 <defs><clipPath id="projects-clip"><rect x="0" y="440" width="1200" height="310"/></clipPath><linearGradient id="projects-rain" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ff0303" stop-opacity=".05"/>
-      <stop offset="35%" stop-color="#ff0303" stop-opacity=".3"/>
-      <stop offset="75%" stop-color="#ff0303" stop-opacity=".7"/>
-      <stop offset="100%" stop-color="#ff0303" stop-opacity="10"/>
+      <stop offset="0%" stop-color="#ff0303" stop-opacity=".04"/>
+      <stop offset="35%" stop-color="#ff0303" stop-opacity=".2"/>
+      <stop offset="75%" stop-color="#ff0303" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#ff0303" stop-opacity=".8"/>
     </linearGradient></defs>
 <g clip-path="url(#projects-clip)"><rect x="0" y="440" width="1200" height="310" fill="url(#background)"/>
 <g transform="translate(0 440)"><g font-family="monospace"
@@ -461,14 +461,14 @@
       </text>
 
     </g></g></g>
-<path d="M36 440 H1164" stroke="#ff0303" stroke-opacity=".35"/>
+
 <text x="60" y="476" fill="#ff0303" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">03  /  FEATURED PROJECTS</text>
-<path d="M60 490 H1140" stroke="url(#red-accent)" stroke-width="1"/>
+
 <defs><clipPath id="contact-clip"><rect x="0" y="750" width="1200" height="250"/></clipPath><linearGradient id="contact-rain" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ff0303" stop-opacity=".05"/>
-      <stop offset="35%" stop-color="#ff0303" stop-opacity=".3"/>
-      <stop offset="75%" stop-color="#ff0303" stop-opacity=".7"/>
-      <stop offset="100%" stop-color="#ff0303" stop-opacity="10"/>
+      <stop offset="0%" stop-color="#ff0303" stop-opacity=".04"/>
+      <stop offset="35%" stop-color="#ff0303" stop-opacity=".2"/>
+      <stop offset="75%" stop-color="#ff0303" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#ff0303" stop-opacity=".8"/>
     </linearGradient></defs>
 <g clip-path="url(#contact-clip)"><rect x="0" y="750" width="1200" height="250" fill="url(#background)"/>
 <g transform="translate(0 750)"><g font-family="monospace"
@@ -612,9 +612,9 @@
       </text>
 
     </g></g></g>
-<path d="M36 750 H1164" stroke="#ff0303" stroke-opacity=".35"/>
+
 <text x="60" y="786" fill="#ff0303" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">04  /  CONNECT WITH ME</text>
-<path d="M60 800 H1140" stroke="url(#red-accent)" stroke-width="1"/>
+
 <rect x="60" y="78" width="255" height="145" rx="13" fill="#101010" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".45"/>
 <path d="M78 99 H125" stroke="#ff0303" stroke-width="3" stroke-linecap="round"/>
 <text x="78" y="132" font-family="Arial, sans-serif" font-size="12" fill="#A1A1AA" font-weight="700" text-anchor="start">REPOSITORIES</text>
@@ -760,17 +760,17 @@
 <text x="82" y="530" font-family="Arial, sans-serif" font-size="13" fill="#D4AF37" letter-spacing="1" font-weight="700" text-anchor="start">REPOSITORY 01</text>
 <path d="M82 548 H378" stroke="#333333"/>
 <rect x="82" y="570" width="296" height="92" rx="7" fill="#080808" stroke="#292929"/>
-<path d="M82 684 H378" stroke="#ff0303" stroke-opacity=".55"/>
+
 <rect x="425" y="490" width="340" height="220" rx="13" fill="#101010" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".45"/>
 <text x="447" y="530" font-family="Arial, sans-serif" font-size="13" fill="#D4AF37" letter-spacing="1" font-weight="700" text-anchor="start">REPOSITORY 02</text>
 <path d="M447 548 H743" stroke="#333333"/>
 <rect x="447" y="570" width="296" height="92" rx="7" fill="#080808" stroke="#292929"/>
-<path d="M447 684 H743" stroke="#ff0303" stroke-opacity=".55"/>
+
 <rect x="790" y="490" width="340" height="220" rx="13" fill="#101010" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".45"/>
 <text x="812" y="530" font-family="Arial, sans-serif" font-size="13" fill="#D4AF37" letter-spacing="1" font-weight="700" text-anchor="start">REPOSITORY 03</text>
 <path d="M812 548 H1108" stroke="#333333"/>
 <rect x="812" y="570" width="296" height="92" rx="7" fill="#080808" stroke="#292929"/>
-<path d="M812 684 H1108" stroke="#ff0303" stroke-opacity=".55"/>
+
 <rect x="60" y="800" width="1080" height="165" rx="13" fill="#101010" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".45"/>
 <g transform="translate(195 850)" fill="none" stroke="#ff0303" stroke-width="3" stroke-linejoin="round"><rect x="-22" y="-15" width="44" height="30" rx="5"/><path d="M-20 -12 L0 3 L20 -12"/></g>
 <g transform="translate(465 850)" fill="none" stroke="#ff0303" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-24 -2 L24 -20 L15 20 L2 9 L-7 17 L-5 4 Z"/><path d="M-5 4 L15 -12"/></g>
