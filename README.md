@@ -1,3 +1,4 @@
+<p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg"> <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg"> <img width="100%" alt="Amir Mahdi Zandiyeh" src="./assets/profile-dark.svg"> </picture> </p>
 <p align="center"> <img src="./assets/matrix-hero.svg" width="100%" alt="Amir Mahdi Zandiyeh - Web Developer"/> </p>
 <p align="center"> <img src="./assets/about-me.svg" width="100%" alt="About Amir Mahdi Zandiyeh" /> </p>
 <p align="center"> <img src="./assets/tech-stack.svg" width="100%" alt="Technologies and tools" /> </p>
