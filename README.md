@@ -1,6 +1,6 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/matrix-hero.svg"><img width="100%" alt="Amir Mahdi Zandiyeh — Frontend Developer" src="./assets/Light/matrix-hero.svg"></picture></p>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/about-me.svg"><img width="100%" alt="About Me" src="./assets/Light/about-me-light.svg"></picture></p>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/tech-stack.svg"><img width="100%" alt="Tech Stack" src="./assets/Light/tech-stack-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/about-me.svg"><img width="100%" alt="About Me" src="./assets/Light/about-me.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/tech-stack.svg"><img width="100%" alt="Tech Stack" src="./assets/Light/tech-stack.svg"></picture></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/github-statistics-dark.svg"><img width="100%" alt="GitHub Statistics" src="./assets/github-statistics-light.svg"></picture></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-activity-dark.svg"><img width="100%" alt="Contribution Activity" src="./assets/contribution-activity-light.svg"></picture></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/featured-projects-dark.svg"><img width="100%" alt="Featured Projects" src="./assets/featured-projects-light.svg"></picture></p>
