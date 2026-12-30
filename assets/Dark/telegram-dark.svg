@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" role="img" aria-label="TELEGRAM">
+  <rect width="200" height="140" rx="26" fill="#161b22" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".6"/>
+  <g transform="translate(100 62)" fill="none" stroke="#ff0303" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-24 -2 L24 -20 L15 20 L2 9 L-7 17 L-5 4 Z"/><path d="M-5 4 L15 -12"/></g>
+  <text x="100" y="118" font-family="Arial, sans-serif" font-size="12" letter-spacing="1" fill="#D4AF37" font-weight="700" text-anchor="middle">TELEGRAM</text>
+</svg>
