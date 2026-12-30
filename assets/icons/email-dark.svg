@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" role="img" aria-label="EMAIL">
-  <rect width="200" height="140" rx="26" fill="#161b22" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".6"/>
-  <g transform="translate(100 62)" fill="none" stroke="#ff0303" stroke-width="3" stroke-linejoin="round"><rect x="-22" y="-15" width="44" height="30" rx="5"/><path d="M-20 -12 L0 3 L20 -12"/></g>
-  <text x="100" y="118" font-family="Arial, sans-serif" font-size="12" letter-spacing="1" fill="#D4AF37" font-weight="700" text-anchor="middle">EMAIL</text>
-</svg>
