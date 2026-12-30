@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" role="img" aria-label="GITHUB">
+  <rect width="200" height="140" rx="26" fill="#f6f8fa" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".6"/>
+  <g transform="translate(100 62)" fill="#ff0303"><path d="M0 -23 C-14 -23 -25 -12 -25 2 C-25 13 -18 21 -8 24 C-6 24 -6 22 -6 20 L-6 15 C-15 18 -17 11 -17 11 C-19 7 -21 7 -21 7 C-24 5 -21 5 -21 5 C-17 5 -16 9 -16 9 C-13 14 -8 12 -6 11 C-6 8 -5 6 -4 5 C-13 4 -19 1 -19 -8 C-19 -12 -17 -15 -14 -17 C-15 -20 -14 -24 -14 -24 C-14 -24 -10 -25 -5 -21 C-1 -22 2 -22 6 -21 C11 -25 15 -24 15 -24 C15 -24 16 -20 15 -17 C18 -14 19 -11 19 -8 C19 1 13 4 4 5 C6 7 6 9 6 12 L6 20 C6 22 6 24 8 24 C18 21 25 13 25 2 C25 -12 14 -23 0 -23 Z"/></g>
+  <text x="100" y="118" font-family="Arial, sans-serif" font-size="12" letter-spacing="1" fill="#D4AF37" font-weight="700" text-anchor="middle">GITHUB</text>
+</svg>
