@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 250 1200 190" role="img" aria-labelledby="title"><defs><clipPath id="panel-clip"><rect x="1.0" y="251.0" width="1198.0" height="188.0" rx="26" /></clipPath></defs><g clip-path="url(#panel-clip)"><title id="title">Contribution Activity</title>
+<defs>
+ <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#ffffff" /><stop offset="100%" stop-color="#ffffff" />
+ </linearGradient>
+ <linearGradient id="red-accent" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#ff0303" stop-opacity="0" />
+  <stop offset=".5" stop-color="#ff0303" />
+  <stop offset="1" stop-color="#ff0303" stop-opacity="0" />
+ </linearGradient>
+</defs>
+<rect width="1200" height="1000" fill="#ffffff" />
+<defs><clipPath id="activity-clip"><rect x="0" y="250" width="1200" height="190" /></clipPath><linearGradient id="activity-rain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff0303" stop-opacity=".03" />
+      <stop offset="35%" stop-color="#ff0303" stop-opacity=".12" />
+      <stop offset="75%" stop-color="#ff0303" stop-opacity=".25" />
+      <stop offset="100%" stop-color="#ff0303" stop-opacity=".45" />
+    </linearGradient></defs>
+<g clip-path="url(#activity-clip)"><rect x="0" y="250" width="1200" height="190" fill="url(#background)" />
+<g transform="translate(0 250)"><g font-family="monospace" font-size="15" font-weight="bold" fill="url(#activity-rain)">
+
+      
+      <text x="12" y="-180">1<tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan>
+        <animate attributeName="y" from="-180" to="510" dur="8s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="55" y="-300">0<tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan>
+        <animate attributeName="y" from="-300" to="500" dur="11s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="100" y="-100">1<tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">1</tspan>
+        <animate attributeName="y" from="-100" to="500" dur="9s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="145" y="-250">0<tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan>
+        <animate attributeName="y" from="-250" to="520" dur="12s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="190" y="-350">1<tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">0</tspan>
+        <animate attributeName="y" from="-350" to="500" dur="10s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="235" y="-150">0<tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan>
+        <animate attributeName="y" from="-150" to="500" dur="7s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="280" y="-400">1<tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">0</tspan>
+        <animate attributeName="y" from="-400" to="500" dur="13s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="325" y="-200">0<tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan>
+        <animate attributeName="y" from="-200" to="500" dur="9s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="370" y="-320">1<tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">0</tspan>
+        <animate attributeName="y" from="-320" to="500" dur="11s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="415" y="-100">0<tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan>
+        <animate attributeName="y" from="-100" to="500" dur="8s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="460" y="-270">1<tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">1</tspan>
+        <animate attributeName="y" from="-270" to="500" dur="12s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="505" y="-380">0<tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan>
+        <animate attributeName="y" from="-380" to="500" dur="10s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="550" y="-160">1<tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan>
+        <animate attributeName="y" from="-160" to="500" dur="7s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="595" y="-300">0<tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan>
+        <animate attributeName="y" from="-300" to="500" dur="13s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="640" y="-120">1<tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">0</tspan>
+        <animate attributeName="y" from="-120" to="500" dur="9s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="685" y="-350">0<tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan>
+        <animate attributeName="y" from="-350" to="500" dur="11s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="730" y="-220">1<tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan>
+        <animate attributeName="y" from="-220" to="500" dur="8s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="775" y="-400">0<tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan>
+        <animate attributeName="y" from="-400" to="500" dur="12s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="820" y="-140">1<tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">1</tspan>
+        <animate attributeName="y" from="-140" to="500" dur="10s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="865" y="-300">0<tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan>
+        <animate attributeName="y" from="-300" to="500" dur="9s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="910" y="-180">1<tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan>
+        <animate attributeName="y" from="-180" to="500" dur="7s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="955" y="-380">0<tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan>
+        <animate attributeName="y" from="-380" to="500" dur="13s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="1000" y="-120">1<tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan>
+        <animate attributeName="y" from="-120" to="500" dur="10s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="1045" y="-280">0<tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan>
+        <animate attributeName="y" from="-280" to="500" dur="8s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="1090" y="-400">1<tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan>
+        <animate attributeName="y" from="-400" to="500" dur="11s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="1135" y="-160">0<tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan>
+        <animate attributeName="y" from="-160" to="500" dur="9s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="1180" y="-320">1<tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan>
+        <animate attributeName="y" from="-320" to="500" dur="12s" repeatCount="indefinite" />
+      </text>
+
+    </g></g></g>
+
+<text x="60" y="274" fill="#ff0303" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">02  /  CONTRIBUTION ACTIVITY</text>
+
+<rect x="60" y="285" width="525" height="130" rx="13" fill="#f6f8fa" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".45" />
+<rect x="615" y="285" width="525" height="130" rx="13" fill="#f6f8fa" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".45" />
+<text x="82" y="313" font-family="Arial, sans-serif" font-size="13" fill="#1f2328" font-weight="700" text-anchor="start">CONTRIBUTIONS</text>
+<rect x="82" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="111" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="140" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="169" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="198" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="227" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="256" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="285" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="314" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="343" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="372" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="401" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="430" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="459" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="488" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="517" y="331" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="82" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="111" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="140" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="169" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="198" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="227" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="256" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="285" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="314" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="343" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="372" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="401" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="430" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="459" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="488" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="517" y="340" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="82" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="111" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="140" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="169" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="198" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="227" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="256" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="285" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="314" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="343" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="372" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="401" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="430" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="459" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="488" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="517" y="349" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="82" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="111" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="140" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="169" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="198" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="227" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="256" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="285" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="314" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="343" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="372" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="401" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="430" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="459" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="488" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="517" y="358" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="82" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="111" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="140" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="169" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="198" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="227" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="256" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="285" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="314" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="343" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="372" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="401" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="430" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="459" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="488" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="517" y="367" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="82" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="111" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="140" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="169" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="198" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="227" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="256" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="285" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="314" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="343" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="372" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="401" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="430" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="459" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="488" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="517" y="376" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="82" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="111" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="140" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="169" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="198" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="227" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="256" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="285" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="314" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="343" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="372" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="401" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<rect x="430" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.32" />
+<rect x="459" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.23" />
+<rect x="488" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
+<rect x="517" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
+<text x="637" y="313" font-family="Arial, sans-serif" font-size="13" fill="#1f2328" font-weight="700" text-anchor="start">LANGUAGES</text>
+<text x="637" y="345" font-family="Arial, sans-serif" font-size="12" fill="#424a53" font-weight="600" text-anchor="start">HTML</text>
+<rect x="760" y="336" width="330" height="6" rx="3" fill="#eaeef2" />
+<rect x="760" y="336" width="8" height="6" rx="3" fill="#ff0303" />
+<text x="637" y="367" font-family="Arial, sans-serif" font-size="12" fill="#424a53" font-weight="600" text-anchor="start">CSS</text>
+<rect x="760" y="358" width="330" height="6" rx="3" fill="#eaeef2" />
+<rect x="760" y="358" width="8" height="6" rx="3" fill="#ff0303" />
+<text x="637" y="389" font-family="Arial, sans-serif" font-size="12" fill="#424a53" font-weight="600" text-anchor="start">JavaScript</text>
+<rect x="760" y="380" width="330" height="6" rx="3" fill="#eaeef2" />
+<rect x="760" y="380" width="8" height="6" rx="3" fill="#ff0303" />
+</g><rect x="1.0" y="251.0" width="1198.0" height="188.0" rx="26" fill="none" stroke="#ff0303" stroke-opacity=".6" stroke-width="2" /></svg>
