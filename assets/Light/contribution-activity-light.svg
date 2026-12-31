@@ -274,13 +274,13 @@
 <rect x="488" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.15" />
 <rect x="517" y="385" width="19" height="6" rx="1.5" fill="#ff0303" opacity="0.44" />
 <text x="637" y="313" font-family="Arial, sans-serif" font-size="13" fill="#1f2328" font-weight="700" text-anchor="start">LANGUAGES</text>
-<text x="637" y="345" font-family="Arial, sans-serif" font-size="12" fill="#424a53" font-weight="600" text-anchor="start">HTML</text>
+<text x="637" y="345" font-family="Arial, sans-serif" font-size="14" fill="#424a53" font-weight="700" text-anchor="start">HTML</text>
 <rect x="760" y="336" width="330" height="6" rx="3" fill="#eaeef2" />
 <rect x="760" y="336" width="8" height="6" rx="3" fill="#ff0303" />
-<text x="637" y="367" font-family="Arial, sans-serif" font-size="12" fill="#424a53" font-weight="600" text-anchor="start">CSS</text>
+<text x="637" y="367" font-family="Arial, sans-serif" font-size="14" fill="#424a53" font-weight="700" text-anchor="start">CSS</text>
 <rect x="760" y="358" width="330" height="6" rx="3" fill="#eaeef2" />
 <rect x="760" y="358" width="8" height="6" rx="3" fill="#ff0303" />
-<text x="637" y="389" font-family="Arial, sans-serif" font-size="12" fill="#424a53" font-weight="600" text-anchor="start">JavaScript</text>
+<text x="637" y="389" font-family="Arial, sans-serif" font-size="14" fill="#424a53" font-weight="700" text-anchor="start">JavaScript</text>
 <rect x="760" y="380" width="330" height="6" rx="3" fill="#eaeef2" />
 <rect x="760" y="380" width="8" height="6" rx="3" fill="#ff0303" />
 </g><rect x="1.0" y="251.0" width="1198.0" height="188.0" rx="26" fill="none" stroke="#ff0303" stroke-opacity=".6" stroke-width="2" /></svg>
