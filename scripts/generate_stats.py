@@ -7,8 +7,8 @@ USERNAME = os.environ.get("GITHUB_USERNAME", "MRZANDIYEH-DEV")
 TOKEN = os.environ.get("GITHUB_TOKEN")
 ROOT = Path(__file__).resolve().parents[1]
 SVG_PATHS = [
-    ROOT / "assets" / "github-statistics-dark.svg",
-    ROOT / "assets" / "github-statistics-light.svg",
+    ROOT / "assets" / "Dark" / "github-statistics-dark.svg",
+    ROOT / "assets" / "Light" / "github-statistics-light.svg",
 ]
 
 def github_request(url):
