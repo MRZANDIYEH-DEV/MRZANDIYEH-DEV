@@ -6,6 +6,6 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/featured-projects-dark.svg"><img width="100%" alt="Featured Projects" src="./assets/Light/featured-projects-light.svg"></picture></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/connect-dark.svg"><img width="100%" alt="Connect With Me" src="./assets/Light/connect-light.svg"></picture></p>
 <p align="center"><a href="mailto:zandamirm@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/email-dark.svg"><img width="24%" alt="Email" src="./assets/Light/email-light.svg"></picture></a>
-<a href="https://t.me/Am1zand"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/telegram-dark.svg"><img width="24%" alt="Telegram" src="./assets/Light/telegrama-light.svg"></picture></a>
+<a href="https://t.me/Am1zand"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/telegram-dark.svg"><img width="24%" alt="Telegram" src="./assets/Light/telegram-light.svg"></picture></a>
 <a href="https://github.com/MRZANDIYEH-DEV"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/github-dark.svg"><img width="24%" alt="GitHub" src="./assets/Light/github-light.svg"></picture></a>
 <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/Dark/instagram-dark.svg"><img width="24%" alt="Instagram" src="./assets/Light/instagram-light.svg"></picture></a></p>
