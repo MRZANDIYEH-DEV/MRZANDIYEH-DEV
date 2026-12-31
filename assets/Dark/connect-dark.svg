@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="50" viewBox="0 750 1200 50" role="img" aria-labelledby="title"><defs><clipPath id="panel-clip"><rect x="1.0" y="751.0" width="1198.0" height="48.0" rx="26" /></clipPath></defs><g clip-path="url(#panel-clip)"><title id="title">Connect With Me</title>
+<defs>
+ <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#0d1117" /><stop offset="100%" stop-color="#0d1117" />
+ </linearGradient>
+ <linearGradient id="red-accent" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#ff0303" stop-opacity="0" />
+  <stop offset=".5" stop-color="#ff0303" />
+  <stop offset="1" stop-color="#ff0303" stop-opacity="0" />
+ </linearGradient>
+</defs>
+<rect width="1200" height="1000" fill="#0d1117" />
+<defs><clipPath id="contact-clip"><rect x="0" y="750" width="1200" height="250" /></clipPath><linearGradient id="contact-rain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff0303" stop-opacity=".04" />
+      <stop offset="35%" stop-color="#ff0303" stop-opacity=".2" />
+      <stop offset="75%" stop-color="#ff0303" stop-opacity=".45" />
+      <stop offset="100%" stop-color="#ff0303" stop-opacity=".8" />
+    </linearGradient></defs>
+<g clip-path="url(#contact-clip)"><rect x="0" y="750" width="1200" height="250" fill="url(#background)" />
+<g transform="translate(0 750)"><g font-family="monospace" font-size="15" font-weight="bold" fill="url(#contact-rain)">
+
+      
+      <text x="12" y="-180">1<tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan><tspan x="12" dy="20">1</tspan><tspan x="12" dy="20">0</tspan>
+        <animate attributeName="y" from="-180" to="510" dur="8s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="55" y="-300">0<tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan><tspan x="55" dy="20">1</tspan><tspan x="55" dy="20">0</tspan>
+        <animate attributeName="y" from="-300" to="500" dur="11s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="100" y="-100">1<tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">0</tspan><tspan x="100" dy="20">1</tspan><tspan x="100" dy="20">1</tspan>
+        <animate attributeName="y" from="-100" to="500" dur="9s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="145" y="-250">0<tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan><tspan x="145" dy="20">1</tspan><tspan x="145" dy="20">0</tspan>
+        <animate attributeName="y" from="-250" to="520" dur="12s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="190" y="-350">1<tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">0</tspan><tspan x="190" dy="20">1</tspan><tspan x="190" dy="20">0</tspan>
+        <animate attributeName="y" from="-350" to="500" dur="10s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="235" y="-150">0<tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">1</tspan><tspan x="235" dy="20">0</tspan>
+        <animate attributeName="y" from="-150" to="500" dur="7s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="280" y="-400">1<tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">0</tspan><tspan x="280" dy="20">1</tspan><tspan x="280" dy="20">0</tspan>
+        <animate attributeName="y" from="-400" to="500" dur="13s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="325" y="-200">0<tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan><tspan x="325" dy="20">1</tspan><tspan x="325" dy="20">0</tspan>
+        <animate attributeName="y" from="-200" to="500" dur="9s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="370" y="-320">1<tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">0</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">1</tspan><tspan x="370" dy="20">0</tspan>
+        <animate attributeName="y" from="-320" to="500" dur="11s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="415" y="-100">0<tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan><tspan x="415" dy="20">1</tspan><tspan x="415" dy="20">0</tspan>
+        <animate attributeName="y" from="-100" to="500" dur="8s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="460" y="-270">1<tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">0</tspan><tspan x="460" dy="20">1</tspan><tspan x="460" dy="20">1</tspan>
+        <animate attributeName="y" from="-270" to="500" dur="12s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="505" y="-380">0<tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">1</tspan><tspan x="505" dy="20">0</tspan>
+        <animate attributeName="y" from="-380" to="500" dur="10s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="550" y="-160">1<tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">1</tspan><tspan x="550" dy="20">0</tspan><tspan x="550" dy="20">1</tspan>
+        <animate attributeName="y" from="-160" to="500" dur="7s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="595" y="-300">0<tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan><tspan x="595" dy="20">0</tspan><tspan x="595" dy="20">1</tspan>
+        <animate attributeName="y" from="-300" to="500" dur="13s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="640" y="-120">1<tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">1</tspan><tspan x="640" dy="20">0</tspan><tspan x="640" dy="20">0</tspan>
+        <animate attributeName="y" from="-120" to="500" dur="9s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="685" y="-350">0<tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan><tspan x="685" dy="20">1</tspan><tspan x="685" dy="20">0</tspan>
+        <animate attributeName="y" from="-350" to="500" dur="11s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="730" y="-220">1<tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan><tspan x="730" dy="20">0</tspan><tspan x="730" dy="20">1</tspan>
+        <animate attributeName="y" from="-220" to="500" dur="8s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="775" y="-400">0<tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan><tspan x="775" dy="20">1</tspan><tspan x="775" dy="20">0</tspan>
+        <animate attributeName="y" from="-400" to="500" dur="12s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="820" y="-140">1<tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">0</tspan><tspan x="820" dy="20">1</tspan><tspan x="820" dy="20">1</tspan>
+        <animate attributeName="y" from="-140" to="500" dur="10s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="865" y="-300">0<tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">1</tspan><tspan x="865" dy="20">0</tspan>
+        <animate attributeName="y" from="-300" to="500" dur="9s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="910" y="-180">1<tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan><tspan x="910" dy="20">0</tspan><tspan x="910" dy="20">1</tspan>
+        <animate attributeName="y" from="-180" to="500" dur="7s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="955" y="-380">0<tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan><tspan x="955" dy="20">1</tspan><tspan x="955" dy="20">0</tspan>
+        <animate attributeName="y" from="-380" to="500" dur="13s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="1000" y="-120">1<tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">0</tspan><tspan x="1000" dy="20">1</tspan>
+        <animate attributeName="y" from="-120" to="500" dur="10s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="1045" y="-280">0<tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan><tspan x="1045" dy="20">1</tspan><tspan x="1045" dy="20">0</tspan>
+        <animate attributeName="y" from="-280" to="500" dur="8s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="1090" y="-400">1<tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan><tspan x="1090" dy="20">0</tspan><tspan x="1090" dy="20">1</tspan>
+        <animate attributeName="y" from="-400" to="500" dur="11s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="1135" y="-160">0<tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">1</tspan><tspan x="1135" dy="20">0</tspan>
+        <animate attributeName="y" from="-160" to="500" dur="9s" repeatCount="indefinite" />
+      </text>
+
+      
+      <text x="1180" y="-320">1<tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan><tspan x="1180" dy="20">1</tspan><tspan x="1180" dy="20">0</tspan>
+        <animate attributeName="y" from="-320" to="500" dur="12s" repeatCount="indefinite" />
+      </text>
+
+    </g></g></g>
+
+<text x="60" y="786" fill="#ff0303" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">04  /  CONNECT WITH ME</text>
+
+</g><rect x="1.0" y="751.0" width="1198.0" height="48.0" rx="26" fill="none" stroke="#ff0303" stroke-opacity=".6" stroke-width="2" /></svg>
