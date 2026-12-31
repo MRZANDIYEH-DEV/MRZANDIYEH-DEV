@@ -92,7 +92,7 @@
 
     </g>
 
-    <path d="M48 76 H1152" stroke="#d0d7de" stroke-width="1" />
+    <path d="M48 76 H1152" stroke="#aeb9c4" stroke-width="1" />
 
     
     <g font-family="Arial, sans-serif">
@@ -128,10 +128,10 @@
     </g>
 
     
-    <path d="M620 94 V296" stroke="#d0d7de" stroke-width="1" />
+    <path d="M620 94 V296" stroke="#aeb9c4" stroke-width="1" />
 
     
-    <rect x="660" y="94" width="492" height="202" rx="12" fill="#f6f8fa" stroke="#d0d7de" />
+    <rect x="660" y="94" width="492" height="202" rx="12" fill="#f6f8fa" stroke="#aeb9c4" />
 
     
     <g font-family="Arial, sans-serif">
@@ -152,20 +152,20 @@
       <rect x="1004" y="131" width="118" height="20" rx="10" fill="#ffebe9" stroke="#76202D" />
       <text x="1063" y="145" font-size="10" letter-spacing="1" fill="#c81e3a" text-anchor="middle">IN PROGRESS</text>
 
-      <rect x="706" y="160" width="56" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de" />
+      <rect x="706" y="160" width="56" height="22" rx="11" fill="#f6f8fa" stroke="#aeb9c4" />
       <text x="734" y="175" font-size="11" letter-spacing=".5" fill="#1f2328" text-anchor="middle">HTML</text>
-      <rect x="770" y="160" width="49" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de" />
+      <rect x="770" y="160" width="49" height="22" rx="11" fill="#f6f8fa" stroke="#aeb9c4" />
       <text x="794" y="175" font-size="11" letter-spacing=".5" fill="#1f2328" text-anchor="middle">CSS</text>
-      <rect x="827" y="160" width="92" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de" />
+      <rect x="827" y="160" width="92" height="22" rx="11" fill="#f6f8fa" stroke="#aeb9c4" />
       <text x="873" y="175" font-size="11" letter-spacing=".5" fill="#1f2328" text-anchor="middle">JAVASCRIPT</text>
-      <rect x="706" y="188" width="94" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de" />
+      <rect x="706" y="188" width="94" height="22" rx="11" fill="#f6f8fa" stroke="#aeb9c4" />
       <text x="753" y="203" font-size="11" letter-spacing=".5" fill="#1f2328" text-anchor="middle">BOOTSTRAP</text>
-      <rect x="808" y="188" width="98" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de" />
+      <rect x="808" y="188" width="98" height="22" rx="11" fill="#f6f8fa" stroke="#aeb9c4" />
       <text x="857" y="203" font-size="11" letter-spacing=".5" fill="#1f2328" text-anchor="middle">WORDPRESS</text>
-      <rect x="914" y="188" width="94" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de" />
+      <rect x="914" y="188" width="94" height="22" rx="11" fill="#f6f8fa" stroke="#aeb9c4" />
       <text x="961" y="203" font-size="11" letter-spacing=".5" fill="#1f2328" text-anchor="middle">ELEMENTOR</text>
 
-      <path d="M692 222 H1122" stroke="#d0d7de" />
+      <path d="M692 222 H1122" stroke="#aeb9c4" />
 
       
       <rect x="692" y="232" width="3" height="18" rx="1.5" fill="#9A7B1E" />
@@ -175,15 +175,15 @@
       <rect x="1060" y="229" width="62" height="20" rx="10" fill="#fff8c5" stroke="#8D6A28" />
       <text x="1091" y="243" font-size="10" letter-spacing="1" fill="#9A7B1E" text-anchor="middle">SOON</text>
 
-      <rect x="706" y="258" width="65" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de" />
+      <rect x="706" y="258" width="65" height="22" rx="11" fill="#f6f8fa" stroke="#aeb9c4" />
       <text x="738" y="273" font-size="11" letter-spacing=".5" fill="#1f2328" text-anchor="middle">MYSQL</text>
-      <rect x="779" y="258" width="49" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de" />
+      <rect x="779" y="258" width="49" height="22" rx="11" fill="#f6f8fa" stroke="#aeb9c4" />
       <text x="803" y="273" font-size="11" letter-spacing=".5" fill="#1f2328" text-anchor="middle">PHP</text>
-      <rect x="836" y="258" width="71" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de" />
+      <rect x="836" y="258" width="71" height="22" rx="11" fill="#f6f8fa" stroke="#aeb9c4" />
       <text x="871" y="273" font-size="11" letter-spacing=".5" fill="#1f2328" text-anchor="middle">SERVER</text>
-      <rect x="915" y="258" width="83" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de" />
+      <rect x="915" y="258" width="83" height="22" rx="11" fill="#f6f8fa" stroke="#aeb9c4" />
       <text x="956" y="273" font-size="11" letter-spacing=".5" fill="#1f2328" text-anchor="middle">DATABASE</text>
-      <rect x="1006" y="258" width="106" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de" />
+      <rect x="1006" y="258" width="106" height="22" rx="11" fill="#f6f8fa" stroke="#aeb9c4" />
       <text x="1059" y="273" font-size="11" letter-spacing=".5" fill="#1f2328" text-anchor="middle">FRAMEWORKS</text>
 
     </g>
