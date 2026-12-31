@@ -160,17 +160,17 @@
 
 <rect x="60" y="490" width="340" height="220" rx="13" fill="#f6f8fa" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".45" />
 <text x="82" y="530" font-family="Arial, sans-serif" font-size="13" fill="#9A7B1E" letter-spacing="1" font-weight="700" text-anchor="start">REPOSITORY 01</text>
-<path d="M82 548 H378" stroke="#d0d7de" />
-<rect x="82" y="570" width="296" height="92" rx="7" fill="#eaeef2" stroke="#eaeef2" />
+<path d="M82 548 H378" stroke="#aeb9c4" />
+<rect x="82" y="570" width="296" height="92" rx="7" fill="#eaeef2" stroke="#c3ccd6" />
 
 <rect x="425" y="490" width="340" height="220" rx="13" fill="#f6f8fa" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".45" />
 <text x="447" y="530" font-family="Arial, sans-serif" font-size="13" fill="#9A7B1E" letter-spacing="1" font-weight="700" text-anchor="start">REPOSITORY 02</text>
-<path d="M447 548 H743" stroke="#d0d7de" />
-<rect x="447" y="570" width="296" height="92" rx="7" fill="#eaeef2" stroke="#eaeef2" />
+<path d="M447 548 H743" stroke="#aeb9c4" />
+<rect x="447" y="570" width="296" height="92" rx="7" fill="#eaeef2" stroke="#c3ccd6" />
 
 <rect x="790" y="490" width="340" height="220" rx="13" fill="#f6f8fa" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".45" />
 <text x="812" y="530" font-family="Arial, sans-serif" font-size="13" fill="#9A7B1E" letter-spacing="1" font-weight="700" text-anchor="start">REPOSITORY 03</text>
-<path d="M812 548 H1108" stroke="#d0d7de" />
-<rect x="812" y="570" width="296" height="92" rx="7" fill="#eaeef2" stroke="#eaeef2" />
+<path d="M812 548 H1108" stroke="#aeb9c4" />
+<rect x="812" y="570" width="296" height="92" rx="7" fill="#eaeef2" stroke="#c3ccd6" />
 
 </g><rect x="1.0" y="441.0" width="1198.0" height="308.0" rx="26" fill="none" stroke="#ff0303" stroke-opacity=".6" stroke-width="2" /></svg>
