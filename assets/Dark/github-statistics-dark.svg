@@ -168,7 +168,7 @@
 <rect x="610" y="78" width="255" height="145" rx="13" fill="#101010" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".45" />
 <path d="M628 99 H675" stroke="#ff0303" stroke-width="3" stroke-linecap="round" />
 <text x="628" y="132" font-family="Arial, sans-serif" font-size="12" fill="#A1A1AA" font-weight="700" text-anchor="start">FOLLOWERS</text>
-<text x="628" y="190" font-family="Arial, sans-serif" font-size="34" fill="#F2F2F2" font-weight="800" text-anchor="start">1</text>
+<text x="628" y="190" font-family="Arial, sans-serif" font-size="34" fill="#F2F2F2" font-weight="800" text-anchor="start">2</text>
 <rect x="885" y="78" width="255" height="145" rx="13" fill="#101010" fill-opacity=".94" stroke="#ff0303" stroke-opacity=".45" />
 <path d="M903 99 H950" stroke="#ff0303" stroke-width="3" stroke-linecap="round" />
 <text x="903" y="132" font-family="Arial, sans-serif" font-size="12" fill="#A1A1AA" font-weight="700" text-anchor="start">CONTRIBUTIONS</text>
